@@ -1,4 +1,4 @@
-Notes from Wednesday, Feb. 4.
+Rough notes from Wednesday, Feb. 4.
 
 ### Project backlog
 
