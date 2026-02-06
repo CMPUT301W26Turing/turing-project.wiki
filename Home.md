@@ -10,4 +10,4 @@
 | Miro | miro | mirocsd |
 
 ## Meeting Minutes
-[Meeting Minutes 1](url)
+[Meeting Minutes 1](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-1)
