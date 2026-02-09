@@ -1,3 +1,4 @@
+## User
 ### User (abstract)
 | Responsibilities | Collaborators |
 |------|------|
@@ -21,6 +22,17 @@
 |  |  |
 
 ### Admin (extends User)
+| Responsibilities | Collaborators |
+|------|------|
+|  |  |
+ 
+## Event
+### EventActivity
+| Responsibilities | Collaborators |
+|------|------|
+|  |  |
+
+### EventEditActivity
 | Responsibilities | Collaborators |
 |------|------|
 |  |  |
