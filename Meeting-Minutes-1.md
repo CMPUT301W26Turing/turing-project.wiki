@@ -1,4 +1,5 @@
 Rough notes from Wednesday, Feb. 4.
+Attendance: all members
 
 ### Project backlog
 
