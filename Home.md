@@ -17,3 +17,5 @@
   - [team.txt](https://github.com/CMPUT301W26Turing/turing-project/blob/main/doc/team.txt)
 - Part 2:
   - [Product Backlog](https://github.com/orgs/CMPUT301W26Turing/projects/3)
+  - [Storyboard] #TODO
+  - [CRC Cards](
