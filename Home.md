@@ -18,4 +18,4 @@
 - Part 2:
   - [Product Backlog](https://github.com/orgs/CMPUT301W26Turing/projects/3)
   - [Storyboard] #TODO
-  - [CRC Cards](
+  - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
