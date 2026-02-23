@@ -10,7 +10,7 @@
 | Miro | miro | mirocsd |
 
 ## Meeting Minutes
-[Meeting Minutes 1](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-1)
+[Meeting Minutes 1](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-1)  
 [Meeting Minutes 2](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-2)
 
 ## Project Checkpoints
