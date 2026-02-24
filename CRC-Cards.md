@@ -70,7 +70,9 @@
 ### EventController
 | Responsibilities | Collaborators |
 |------|------|
-| 
+| Create new Events | Event |
+| Update Event Details | Organizer |
+| Delete or Archive Events | 
 
 ### EventDB
 | Responsibilities | Collaborators |
