@@ -9,5 +9,5 @@
 <img width="1000" height="600" alt="Adm-page 3_00" src="https://github.com/user-attachments/assets/31336301-6fb2-4c54-9836-55a8242d9235" />
 
 
-<img width="1000" height="600" alt="Adm-page 4_00" src="https://github.com/user-attachments/assets/9713c3ad-1d02-47c9-9a5e-0d0844472f61" />
+<img width="1000" height="800" alt="Adm-page 4_00" src="https://github.com/user-attachments/assets/9713c3ad-1d02-47c9-9a5e-0d0844472f61" />
 
