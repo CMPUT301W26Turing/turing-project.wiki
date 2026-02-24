@@ -21,7 +21,7 @@
 |------|------|
 | Create/Manage events | Event |
 | Set Registration Periods | Entrant |
-| Upload/Edit Event Poster | Administrator |
+| Upload/Edit Event Poster | Admin |
 | Generate QR Code | QR Code |
 | View list of waitlist/invited/status | Notification |
 | Optionally Set limit of entrants | GeolocationRecord |
@@ -30,7 +30,13 @@
 ### Admin (extends User)
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Manage Users and Organizers | User |
+| Remove Organizers | Organizer |
+| Moderate Content | Event |
+| Browse Uploaded Posters | PosterImage |
+| Remove Posters | Notification |
+| Browse Events | |
+| Review Logs and Notifications |
  
 ## Event
 ### EventActivity
