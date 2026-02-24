@@ -24,19 +24,19 @@
 | Upload/Edit Event Poster | Admin |
 | Generate QR Code | QR Code |
 | View list of waitlist/invited/status | Notification |
-| Optionally Set limit of entrants | GeolocationRecord |
-| View entrants on GeoLocation | |
+| Optionally limit number of entrants | GeolocationRecord |
+| View entrants join location on map | |
 
 ### Admin (extends User)
 | Responsibilities | Collaborators |
 |------|------|
-| Manage Users and Organizers | User |
+| Manage Users and Organizers | Entrant |
 | Remove Organizers | Organizer |
 | Moderate Content | Event |
 | Browse Uploaded Posters | PosterImage |
 | Remove Posters | Notification |
 | Browse Events | |
-| Review Logs and Notifications |
+| Review Logs and Notifications | |
  
 ## Event
 ### EventActivity
