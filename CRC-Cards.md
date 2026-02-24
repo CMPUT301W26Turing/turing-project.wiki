@@ -187,28 +187,7 @@
 | Create a new system log with a description, name, and timestamp | SysLog |
 | Get system log information from the Firebase Firestore database | SysLogList |
 
-## Entrant
-### EntrantBrowseEventsActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display a list of available events | EventList |
-| Receive user input to filter by interests and availability | Entrant |
-
-### EntrantDashboardActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display number of joined events | Entrant |
-| Receive input to join by QR code | QRCode |
-| Receive input to view notifications | Notification |
-| Receive input to view history | UserEventHistory |
-| Receive input to view profile | |
-
-### EntrantNotificationsActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display a list of active notifications | EntrantDashboardActivity |
-| Receive input to accept an event invitation | Entrant |
-
+## System
 ### WaitingList
 | Responsibilities | Collaborators |
 |------|------|
@@ -278,4 +257,26 @@
 | Associate location with specific event | Event |
 | Provide location data for event maps | EventController |
 | Retrieve location for analytics/reporting | Admin |
+
+## Entrant
+### EntrantBrowseEventsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of available events | EventList |
+| Receive user input to filter by interests and availability | Entrant |
+
+### EntrantDashboardActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display number of joined events | Entrant |
+| Receive input to join by QR code | QRCode |
+| Receive input to view notifications | Notification |
+| Receive input to view history | UserEventHistory |
+| Receive input to view profile | |
+
+### EntrantNotificationsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of active notifications | EntrantDashboardActivity |
+| Receive input to accept an event invitation | Entrant |
 
