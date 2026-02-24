@@ -30,17 +30,57 @@
 ### EventActivity
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Displays information related to an Event | EventController |
+| Receives user input to join an Event's WaitingList | WaitingList |
+| Receives user input to withdraw from an Event's WaitingList | Entrant |
+
+### EventListBrowseActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Displays a list of active Events | EventList |
+| Receive user input to view an Event | EventController |
+| | Entrant |
+
+### EventListHistoryActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Displays a list of Events an Entrant has visited | EventController |
+| Displays the status of a user's acceptance status | Entrant |
+| | EventList |
 
 ### EventEditActivity
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Displays information related to an Event | EventController |
+| Receives user input to limit the number of entrants | Organizer |
+| Receives user input to navigate to Manage Assets page | ManageAssetsActivity |
 
+### EventController
+| Responsibilities | Collaborators |
+|------|------|
+| 
+
+### EventDB
+| Responsibilities | Collaborators |
+|------|------|
+| Adds an Event to the Firebase Firestore database | EventController |
+| Edit/delete an event in the Firebase Firestore database | EventDBController |
+| Get Event data from the Firebase Firestore database | Event |
+| Get an EventList from the Firebase Firestore database | EventList |
+
+### EventDBConnector
+| Responsibilities | Collaborators |
+|------|------|
+| Connects to the Firebase Firestore database. | EventDB |
+
+### EventList
+| Responsibilities | Collaborators |
+|------|------|
+| Stores a list of Events | 
 ### Event
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Stores an event and it's details | EventController |
 
 ### WaitingList
 | Responsibilities | Collaborators |
