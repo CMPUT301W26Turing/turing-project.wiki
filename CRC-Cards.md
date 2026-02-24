@@ -213,22 +213,45 @@
 ### WaitingList
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Track entrants who have joined waitlist | Entrant |
+| Add entrants to waitlist | Event |
+| Remove entrants from waitlist | Lottery |
+| Provide data for lottery | Invitation |
+| Update waitlist if accepted/decline/withdrew | SysLog |
+| Enforce maximum number of waitlist slots if limit set | |
+| Persist the waitlist data for history | |
 
 ### Lottery
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Select entrants from WaitingList | Event |
+| Randomly Choose winners | WaitingList |
+| Handle replacement draws if applicable | Invitation |
+| Record lottery results | EventHistory |
+| Trigger notifications to winners/losses | Notification |
+| | Organizer |
 
 ### Invitation
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Store Invitation ID | Event |
+| Link invitation to specific event | Entrant |
+| Link invitation to selected entrant | Organizer |
+| Track invitation status | Notification | WaitingList |
+| Send invitation notification to entrant | EventHistory |
+| Update entrant's registration response | SysLog |
+| Log invitation response for history | |
 
 ### Notification
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Store Notification ID | Event |
+| Store message content | Organizer |
+| Store notification type (LotteryWin/Loss/etc.) | Admin |
+| Store timestamp | Invitation | SysLog |
+| Track accept/decline actions | |
+| Deliver notification to entrant | |
+| Place notification in history for entrant | |
 
 ### QRCode
 | Responsibilities | Collaborators |
