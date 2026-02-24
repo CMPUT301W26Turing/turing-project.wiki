@@ -96,6 +96,8 @@
 |------|------|
 | Stores an event and it's details | EventController |
 
+## Admin
+
 ### AdminDashboardViewActivity
 | Responsibilities | Collaborators |
 |------|------|
@@ -133,19 +135,6 @@
 | | UserList |
 | | UserDB |
 
-### UserList
-| Responsibilities | Collaborators |
-|------|------|
-| Retains a list of users with user information | User |
-| | UserDB |
-
-### UserDB
-| Responsibilities | Collaborators |
-|------|------|
-| Add user information | UserList |
-| Edit existing user information | User |
-| Remove a user from the database | |
-
 ### AdminBrowseImagesActivity
 | Responsibilities | Collaborators |
 |------|------|
@@ -167,6 +156,7 @@
 | Display a list of system logs with associated dates | SysLogList |
 | Receive user input to search system logs | |
 
+## System Logs
 ### SysLogList
 | Responsibilities | Collaborators |
 |------|------|
@@ -183,6 +173,20 @@
 |------|------|
 | Create a new system log with a description, name, and timestamp | SysLog |
 | Get system log information from the Firebase Firestore database | SysLogList |
+
+## User
+### UserList
+| Responsibilities | Collaborators |
+|------|------|
+| Retains a list of users with user information | User |
+| | UserDB |
+
+### UserDB
+| Responsibilities | Collaborators |
+|------|------|
+| Add user information | UserList |
+| Edit existing user information | User |
+| Remove a user from the database | |
 
 ### WaitingList
 | Responsibilities | Collaborators |
