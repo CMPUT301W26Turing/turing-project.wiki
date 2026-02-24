@@ -124,7 +124,12 @@
 ### PosterImage
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Store image file for event | Event |
+| Store metadata about image | Organizer |
+| Display image for event | EventActivity |
+| Replace previous image with updated image | EventController |
+| Ensure image is stored in supported format | Admin |
+| Delete image if inappropriate/event removed | |
 
 ### GeolocationRecord
 | Responsibilities | Collaborators |
