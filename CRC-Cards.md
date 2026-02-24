@@ -19,7 +19,13 @@
 ### Organizer (extends User)
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Create/Manage events | Event |
+| Set Registration Periods | Entrant |
+| Upload/Edit Event Poster | Administrator |
+| Generate QR Code | QR Code |
+| View list of waitlist/invited/status | Notification |
+| Optionally Set limit of entrants | GeolocationRecord |
+| View entrants on GeoLocation | |
 
 ### Admin (extends User)
 | Responsibilities | Collaborators |
