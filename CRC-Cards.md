@@ -101,10 +101,10 @@
 |------|------|
 | Display total number of events | EventDB |
 | Display number of pending events | Admin |
-| Receive input to browse events | |
-| Receive input to manage users | |
-| Receive input to browse images | |
-| Receive input to browse system logs | |
+| Receive input to browse events | AdminBrowseEventsActivity |
+| Receive input to manage users | AdminBrowseImagesActivity |
+| Receive input to browse images | AdminManageUsersActivity |
+| Receive input to browse system logs | AdminSysLogsActivity |
 
 ### AdminBrowseEventsActivity
 | Responsibilities | Collaborators |
@@ -118,11 +118,40 @@
 | Display name, organizer, and date of event | Event |
 | Receive user input to remove event | |
 
+### AdminManageUsersActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of Entrants or Organizers | ManageUsersUserButton |
+| Receive input to view Entrants or Organizers | |
+| Receive input to search users by name or email | |
+
+### ManageUsersUserButton
+| Responsibilities | Collaborators |
+|------|------|
+| Display name of user, contact email | Organizer |
+| Receive input to delete organizer or entrant | Entrant |
+| | UserList |
+| | UserDB |
+
+### UserList
+| Responsibilities | Collaborators |
+|------|------|
+| Retains a list of users with user information | User |
+| | UserDB |
+
+### UserDB
+| Responsibilities | Collaborators |
+|------|------|
+| Add user information | UserList |
+| Edit existing user information | User |
+| Remove a user from the database | |
+
 ### AdminBrowseImagesActivity
 | Responsibilities | Collaborators |
 |------|------|
 | Display a list of images uploaded to events | EventList |
 | Receive input to remove uploaded images | AdminBrowseImagesImage |
+| | EventDB |
 
 ### AdminBrowseImagesImage
 | Responsibilities | Collaborators |
@@ -131,6 +160,29 @@
 | Receive user input to remove image | EventList |
 | | AdminBrowseImagesActivity |
 | | Admin |
+
+### AdminSysLogsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of system logs with associated dates | SysLogList |
+| Receive user input to search system logs | |
+
+### SysLogList
+| Responsibilities | Collaborators |
+|------|------|
+| Retain a list of system logs | SysLog |
+| Append to system logs | SysLogDB |
+
+### SysLog
+| Responsibilities | Collaborators |
+|------|------|
+| Display log name, log details, organizer or entrant information, and time of log | AdminSysLogsActivity |
+
+### SysLogDB
+| Responsibilities | Collaborators |
+|------|------|
+| Create a new system log with a description, name, and timestamp | SysLog |
+| Get system log information from the Firebase Firestore database | SysLogList |
 
 ### WaitingList
 | Responsibilities | Collaborators |
@@ -177,5 +229,5 @@
 | Record timestamp | WaitingList |
 | Associate location with specific event | Event |
 | Provide location data for event maps | EventController |
-| Retrieve location for analytics/reporting | Admin
+| Retrieve location for analytics/reporting | Admin |
 
