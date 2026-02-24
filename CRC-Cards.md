@@ -155,7 +155,10 @@
 ### QRCode
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Generate unique QR Code for event | EventController |
+| Link QR Code to specific event | Event |
+| Store QR Code data for retrieval | Organizer |
+| Allow QR Code to be viewed and downloaded | |
 
 ### PosterImage
 | Responsibilities | Collaborators |
