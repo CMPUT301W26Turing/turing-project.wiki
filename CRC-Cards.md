@@ -21,10 +21,10 @@
 |------|------|
 | Create/Manage events | Event |
 | Set Registration Periods | Entrant |
-| Upload/Edit Event Poster | Admin |
-| Generate QR Code | QR Code |
-| View list of waitlist/invited/status | Notification |
-| Optionally limit number of entrants | GeolocationRecord |
+| Upload/Edit Event Poster | QR Code |
+| Generate QR Code | Notification |
+| View list of waitlist/invited/status | GeolocationRecord |
+| Optionally limit number of entrants |  |
 | View entrants join location on map | |
 
 ### Admin (extends User)
