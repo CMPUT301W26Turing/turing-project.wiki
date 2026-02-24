@@ -96,6 +96,42 @@
 |------|------|
 | Stores an event and it's details | EventController |
 
+### AdminDashboardViewActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display total number of events | EventDB |
+| Display number of pending events | Admin |
+| Receive input to browse events | |
+| Receive input to manage users | |
+| Receive input to browse images | |
+| Receive input to browse system logs | |
+
+### AdminBrowseEventsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display list of organizer-created events | EventDB |
+| | AdminBrowseEventsEvent |
+
+### AdminBrowseEventsEvent
+| Responsibilities | Collaborators |
+|------|------|
+| Display name, organizer, and date of event | Event |
+| Receive user input to remove event | |
+
+### AdminBrowseImagesActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of images uploaded to events | EventList |
+| Receive input to remove uploaded images | AdminBrowseImagesImage |
+
+### AdminBrowseImagesImage
+| Responsibilities | Collaborators |
+|------|------|
+| Display the image associated with event, event name, and image ID | Event |
+| Receive user input to remove image | EventList |
+| | AdminBrowseImagesActivity |
+| | Admin |
+
 ### WaitingList
 | Responsibilities | Collaborators |
 |------|------|
