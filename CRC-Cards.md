@@ -187,70 +187,7 @@
 | Create a new system log with a description, name, and timestamp | SysLog |
 | Get system log information from the Firebase Firestore database | SysLogList |
 
-## Entrant
-### EntrantBrowseEventsActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display a list of available events | EventList |
-| Receive user input to filter by interests and availability | Entrant |
-
-### EntrantDashboardActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display number of joined events | Entrant |
-| Receive input to join by QR code | QRCode |
-| Receive input to view notifications | Notification |
-| Receive input to view history | UserEventHistory |
-| Receive input to view profile | |
-
-### EntrantNotificationsActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display a list of active notifications | EntrantDashboardActivity |
-| Receive input to accept an event invitation | Entrant |
-
-## Organizer
-### OrganizerDashboardActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display number of active events | Organizer |
-| Receive input to view active events | OrganizerViewEventsActivity |
-| Receive input to create an event | OrganizerCreateEventActivity |
-| Receive input to send notification | OrganizerNotificationActivity |
-
-### OrganizerDashboardActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display number of active events | Organizer |
-| Receive input to view active events | OrganizerViewEventsActivity |
-| Receive input to create an event | OrganizerCreateEventActivity |
-| Receive input to send notification | OrganizerNotificationActivity |
-
-### OrganizerCreateEventActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Receive input to upload an image | PosterImage |
-| Receive input for event name and description | Event |
-| Receive input to set event date | EventList |
-| Receive input to publish event | |
-
-### OrganizerViewEventsActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display a list of an organizer's active events | Organizer |
-| Allow navigation to an Event's dashboard page | EventList |
-| | OrganizerEventDashboardActivity |
-
-### OrganizerEventDashboardActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Allow input to enable/disable geolocation requirement | Event |
-| Display the waiting list of users | WaitingList |
-| Allow input to set number of entrants | QRCode |
-| Receive input to navigate to QR code screen | Lottery |
-| Receive input to run lottery | |
-| Receive input to export final enrolled list | |
-
+## System
 ### WaitingList
 | Responsibilities | Collaborators |
 |------|------|
@@ -320,4 +257,68 @@
 | Associate location with specific event | Event |
 | Provide location data for event maps | EventController |
 | Retrieve location for analytics/reporting | Admin |
+
+## Entrant
+### EntrantBrowseEventsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of available events | EventList |
+| Receive user input to filter by interests and availability | Entrant |
+
+### EntrantDashboardActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display number of joined events | Entrant |
+| Receive input to join by QR code | QRCode |
+| Receive input to view notifications | Notification |
+| Receive input to view history | UserEventHistory |
+| Receive input to view profile | |
+
+### EntrantNotificationsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of active notifications | EntrantDashboardActivity |
+| Receive input to accept an event invitation | Entrant |
+
+## Organizer
+### OrganizerDashboardActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display number of active events | Organizer |
+| Receive input to view active events | OrganizerViewEventsActivity |
+| Receive input to create an event | OrganizerCreateEventActivity |
+| Receive input to send notification | OrganizerNotificationActivity |
+
+### OrganizerDashboardActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display number of active events | Organizer |
+| Receive input to view active events | OrganizerViewEventsActivity |
+| Receive input to create an event | OrganizerCreateEventActivity |
+| Receive input to send notification | OrganizerNotificationActivity |
+
+### OrganizerCreateEventActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Receive input to upload an image | PosterImage |
+| Receive input for event name and description | Event |
+| Receive input to set event date | EventList |
+| Receive input to publish event | |
+
+### OrganizerViewEventsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of an organizer's active events | Organizer |
+| Allow navigation to an Event's dashboard page | EventList |
+| | OrganizerEventDashboardActivity |
+
+### OrganizerEventDashboardActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Allow input to enable/disable geolocation requirement | Event |
+| Display the waiting list of users | WaitingList |
+| Allow input to set number of entrants | QRCode |
+| Receive input to navigate to QR code screen | Lottery |
+| Receive input to run lottery | |
+| Receive input to export final enrolled list | |
 
