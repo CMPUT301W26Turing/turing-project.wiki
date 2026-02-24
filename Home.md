@@ -18,5 +18,8 @@
   - [team.txt](https://github.com/CMPUT301W26Turing/turing-project/blob/main/doc/team.txt)
 - Part 2:
   - [Product Backlog](https://github.com/orgs/CMPUT301W26Turing/projects/3)
-  - [Storyboard] #TODO
+  - Storyboard
+    - [Entrant Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Entrant)
+    - [Organizer Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Org)
+    - [Administrator Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Adm)
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
