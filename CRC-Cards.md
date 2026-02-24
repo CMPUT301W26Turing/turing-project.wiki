@@ -129,5 +129,9 @@
 ### GeolocationRecord
 | Responsibilities | Collaborators |
 |------|------|
-|  |  |
+| Store entrant join location | Entrant |
+| Record timestamp | WaitingList |
+| Associate location with specific event | Event |
+| Provide location data for event maps | EventController |
+| Retrieve location for analytics/reporting | Admin
 
