@@ -1,5 +1,0 @@
-[Home](Home)
-[Storyboard (Entrants)](Storyboard_for_entrant)
-[Storyboard (Organizers)](Storyboard_for_Org)
-[Storyboard (Administrators)](Storyboard_for_Adm)
-[CRC Cards](CRC_Cards)
