@@ -94,7 +94,7 @@
 ### Event
 | Responsibilities | Collaborators |
 |------|------|
-| Stores an event and it's details | EventController |
+| Stores an event and its details | EventController |
 
 ## Admin
 
@@ -187,6 +187,28 @@
 | Add user information | UserList |
 | Edit existing user information | User |
 | Remove a user from the database | |
+
+## Entrant
+### EntrantBrowseEventsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of available events | EventList |
+| Receive user input to filter by interests and availability | Entrant |
+
+### EntrantDashboardActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display number of joined events | Entrant |
+| Receive input to join by QR code | QRCode |
+| Receive input to view notifications | Notification |
+| Receive input to view history | UserEventHistory |
+| Receive input to view profile | |
+
+### EntrantNotificationsActivity
+| Responsibilities | Collaborators |
+|------|------|
+| Display a list of active notifications | EntrantDashboardActivity |
+| Receive input to accept an event invitation | Entrant |
 
 ### WaitingList
 | Responsibilities | Collaborators |
