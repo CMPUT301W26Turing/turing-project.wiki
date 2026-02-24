@@ -37,6 +37,19 @@
 | Remove Posters | Notification |
 | Browse Events | |
 | Review Logs and Notifications | |
+
+### UserList
+| Responsibilities | Collaborators |
+|------|------|
+| Retains a list of users with user information | User |
+| | UserDB |
+
+### UserDB
+| Responsibilities | Collaborators |
+|------|------|
+| Add user information | UserList |
+| Edit existing user information | User |
+| Remove a user from the database | |
  
 ## Event
 ### EventActivity
@@ -173,20 +186,6 @@
 |------|------|
 | Create a new system log with a description, name, and timestamp | SysLog |
 | Get system log information from the Firebase Firestore database | SysLogList |
-
-## User
-### UserList
-| Responsibilities | Collaborators |
-|------|------|
-| Retains a list of users with user information | User |
-| | UserDB |
-
-### UserDB
-| Responsibilities | Collaborators |
-|------|------|
-| Add user information | UserList |
-| Edit existing user information | User |
-| Remove a user from the database | |
 
 ## Entrant
 ### EntrantBrowseEventsActivity
