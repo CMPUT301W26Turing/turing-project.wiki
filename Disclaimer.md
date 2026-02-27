@@ -1,0 +1,1 @@
+Note: all the mock UI is created in https://stitch.withgoogle.com/
