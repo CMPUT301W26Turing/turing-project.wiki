@@ -14,7 +14,7 @@ Part 3:
 
 MVVM pattern:
 - DB could be in ViewModel or separate DB class, shouldn't be in the Model class
-- (link)[https://chat.google.com/room/AAQAF1pCSqc/j1uBv17GTM0/j1uBv17GTM0?cls=10]
+- [link](https://chat.google.com/room/AAQAF1pCSqc/j1uBv17GTM0/j1uBv17GTM0?cls=10)
 
 User class:
 - not a requirement that we require email, profile picture, other user information
