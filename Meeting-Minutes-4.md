@@ -1,6 +1,7 @@
 Updates needed to storyboard:
 - Large entrant image should be broken into pieces
 - Each part of the new broken up storyboard should have it's own title/description
+- Same for other storyboards
 
 Updates needed to user stories:
 - Need to tag them with what needs to be done by checkpoint 3, and then with what needs to be done by checkpoint 4
