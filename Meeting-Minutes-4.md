@@ -35,7 +35,8 @@ Zhaoyang - Admin user stories
 
 Miro - Organizer user stories
 
-Matthew - Entrant user stories
+Matthew/Yuze - Entrant user stories
+
 
 Good thing about Collections:
 - Let each Entrant own their own Notification Collection, don't have a massive Notification Collection
