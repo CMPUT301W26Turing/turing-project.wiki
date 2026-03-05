@@ -2,6 +2,9 @@ Updates needed to storyboard:
 - Large entrant image should be broken into pieces
 - Each part of the new broken up storyboard should have it's own title/description
 
+Updates needed to user stories:
+- Need to tag them with what needs to be done by checkpoint 3, and then with what needs to be done by checkpoint 4
+
 Part 3:
 - Part 3 should be getting everything working, don't worry as far as implementation details go.
 - Should be able to open app and it doesn't crash
