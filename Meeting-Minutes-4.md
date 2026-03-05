@@ -42,3 +42,6 @@ Good thing about Collections:
 - Let each Entrant own their own Notification Collection, don't have a massive Notification Collection
 
 When someone joins an event, check if they are an entrant, if they aren't already, call the database function and the uI for creating a new entrant comes up. Database class is the stitching class.
+
+WaitingList:
+- Could make it more general, part of EventList, make it do more than just be a waiting list, or just put it as a list in Event
