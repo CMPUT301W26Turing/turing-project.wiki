@@ -1,5 +1,5 @@
-### Project Notes
-## Project goal (inferred)
+## Project Notes
+### Project goal (inferred)
 Build a working project in phases, ship a demo, then improve quality with structure + unit tests + better data modeling
 Deliverables & timeline (inferred from the talk)
 - Demo first: get something working end-to-end
@@ -9,26 +9,26 @@ Deliverables & timeline (inferred from the talk)
   - unit testing
   - edge-case handling
   - cleanup + documentation
-## Testing expectations
+### Testing expectations
 Why unit tests matter
 - Unit tests protect you when you refactor or add features
 - Without tests, later changes become risky and debugging gets slower
-## What to test
+### What to test
 - Not only “happy path”
 - Also:
   - edge cases
   - invalid inputs
   - boundary conditions
   - failure scenarios
-## Practical workflow
+### Practical workflow
 - Write tests as you build modules (don’t postpone to the end)
 - Run tests frequently (before pushing / before demo)
 - If available, integrate tests into CI
-## Code structure guidance
+### Code structure guidance
 - Keep code modular: separate responsibilities into components/classes
 - Avoid scattering the same logic across multiple files
 - Design so that new features don’t require rewriting everything
-## Data modeling guidance (strong theme)
+### Data modeling guidance (strong theme)
 Don’t duplicate data
 - Avoid storing the same info in multiple places.
 - Duplicates lead to inconsistency and “which one is correct?” bugs
@@ -36,18 +36,18 @@ Prefer references
 - Store a single source of truth
 - Use IDs / references to connect related data instead of copying fields everywhere
 - Think “normalized data” where appropriate
-## Common pitfalls to avoid
+### Common pitfalls to avoid
 - “We’ll add tests later” (later usually never comes)
 - Over-engineering too early
 - Under-engineering so the project becomes unmaintainable
 - Duplicating data structures across modules
-## Action items (what you should do next)
+### Action items (what you should do next)
 - Make sure the demo path works end-to-end
 - Identify core modules and add unit tests for each
 - Add tests for edge cases
 - Review data structures and remove duplication (switch to ID/reference).
 - Refactor after tests exist (tests = safety net)
-## Reconstructed Spoken English (More “as said” / conversational)
+### Reconstructed Spoken English (More “as said” / conversational)
 - This is about making the project more stable and easier to maintain
 - Unit tests are a big deal -- if you change something and it breaks, tests will tell you immediately
   - Don't test the normal cases, also test edge cases, weird inputs etc
