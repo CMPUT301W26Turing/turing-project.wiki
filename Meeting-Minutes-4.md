@@ -31,9 +31,10 @@ Class structure:
 
 Don't forget Javadocs, UML
 
-US 03.01.01 - Zhaoyang
+Zhaoyang - Admin user stories
 
 Miro - Organizer user stories
+
 Matthew - Entrant user stories
 
 Good thing about Collections:
