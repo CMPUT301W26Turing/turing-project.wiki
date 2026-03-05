@@ -1,3 +1,5 @@
+Attendance: All, minus Yuhan
+
 Updates needed to storyboard:
 - Large entrant image should be broken into pieces
 - Each part of the new broken up storyboard should have it's own title/description
