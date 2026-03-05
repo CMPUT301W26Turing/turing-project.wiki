@@ -29,7 +29,7 @@ Class structure:
 - User abstract class should only store stuff that all other classes should have. Since admin and organizer don't require the same profile information that Entrants need, we shouldn't have this info in the User abstract class. User abstract class should only have an isAdmin flag and isBanned flag.
 - When a user opens app, add them to the user collection, if they then try to join an event (with profile information etc.), add them to the Entrant collection. If they try to organize an event, add them to the organizer collection.
 
-Don't forget Javadocs, UML
+Don't forget Javadocs, UML - javadocs needed for Model and Controller (ViewModel?) classes, and the classes that are used the most
 
 Zhaoyang - Admin user stories
 
@@ -39,3 +39,5 @@ Matthew - Entrant user stories
 
 Good thing about Collections:
 - Let each Entrant own their own Notification Collection, don't have a massive Notification Collection
+
+When someone joins an event, check if they are an entrant, if they aren't already, call the database function and the uI for creating a new entrant comes up. Database class is the stitching class.
