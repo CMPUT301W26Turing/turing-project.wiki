@@ -6,4 +6,8 @@ The entrant can delete their profile from the main screen or the â€œMy Profileâ€
 <img width="1200" alt="Delete Profile" src="https://github.com/user-attachments/assets/a210253d-ef22-44ac-afc4-15a0f7ad5053" />
 The entrant can view their event participation history and check the lottery result or the current status of each event.
 <img width="1200" alt="Event History " src="https://github.com/user-attachments/assets/6b622b0c-6e65-4952-905e-723d5e959feb" />
+The entrant can scan a promotional QR code to quickly access the event details page, review the event information, and join the waitlist.
+<img width="1200" alt="Scan" src="https://github.com/user-attachments/assets/7b79c0f7-092a-4ea7-8a6d-77696573b61e" />
+The entrant can view event result and waitlist status notifications, and accept or decline an invitation to confirm participation when selected.
+<img width="1200" alt="Notification" src="https://github.com/user-attachments/assets/81311c3b-f50b-4846-bc8e-e1c526bf4dbf" />
 
