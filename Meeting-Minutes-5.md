@@ -1,0 +1,1 @@
+- UI/Unit tests need to be done in the meantime - mainly model, controller, and primary app functionality e.g. taskbar. 
