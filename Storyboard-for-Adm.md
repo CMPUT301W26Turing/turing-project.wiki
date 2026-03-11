@@ -1,5 +1,5 @@
 
-## The administrator can access the Browse Events page and remove events from the system.
+`The administrator can access the Browse Events page and remove events from the system.`
 <img width="1000" alt="Adm-page 1_00" src="https://github.com/user-attachments/assets/d4ab6c97-bb0b-4034-83d3-b7c5fdc7954b" />
 
 The administrator can access the Manage Users page, view entrant or organizer profiles, and remove the corresponding accounts.
