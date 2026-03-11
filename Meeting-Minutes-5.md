@@ -6,7 +6,7 @@
 - Admin could be done by putting a shield icon somewhere in the UI that is conditionally rendered if the user is an admin
 
 == potential idea
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/a41a6121-9f68-4911-b218-9750845a36b8" />
+<img width="540" height="1200" alt="image" src="https://github.com/user-attachments/assets/a41a6121-9f68-4911-b218-9750845a36b8" />
 - Change Browse Events to Events
 - Change My Notifications to Notifications
 - Inside of these screens, we have a tabbed view for managing notifications and for managing events
