@@ -10,7 +10,7 @@
 ### Entrant (extends User)
 | Responsibilities | Collaborators |
 |------|------|
-| Join/leave waiting list | WaitingList |
+| Join/leave waiting list | Event |
 | Accept/decline invitation | Invitation |
 | View event history | LotterySystem |
 | View number of entrants | |
@@ -24,7 +24,7 @@
 | Upload/Edit Event Poster | QR Code |
 | Generate QR Code | Notification |
 | View list of waitlist/invited/status | GeolocationRecord |
-| Optionally limit number of entrants |  |
+| Optionally limit number of entrants | |
 | View entrants join location on map | |
 
 ### Admin (extends User)
@@ -56,8 +56,8 @@
 | Responsibilities | Collaborators |
 |------|------|
 | Displays information related to an Event | EventController |
-| Receives user input to join an Event's WaitingList | WaitingList |
-| Receives user input to withdraw from an Event's WaitingList | Entrant |
+| Receives user input to join an Event's waitlist | EventController |
+| Receives user input to withdraw from an Event's waitlist | EventController |
 
 ### EventListBrowseActivity
 | Responsibilities | Collaborators |
@@ -85,7 +85,7 @@
 |------|------|
 | Create new Events | Event |
 | Update Event Details | Organizer |
-| Delete or Archive Events | 
+| Delete or Archive Events | |
 
 ### EventDB
 | Responsibilities | Collaborators |
@@ -98,19 +98,19 @@
 ### EventDBConnector
 | Responsibilities | Collaborators |
 |------|------|
-| Connects to the Firebase Firestore database. | EventDB |
+| Connects to the Firebase Firestore database | EventDB |
 
 ### EventList
 | Responsibilities | Collaborators |
 |------|------|
-| Stores a list of Events | 
+| Stores a list of Events | |
+
 ### Event
 | Responsibilities | Collaborators |
 |------|------|
 | Stores an event and its details | EventController |
 
 ## Admin
-
 ### AdminDashboardViewActivity
 | Responsibilities | Collaborators |
 |------|------|
@@ -188,22 +188,11 @@
 | Get system log information from the Firebase Firestore database | SysLogList |
 
 ## System
-### WaitingList
-| Responsibilities | Collaborators |
-|------|------|
-| Track entrants who have joined waitlist | Entrant |
-| Add entrants to waitlist | Event |
-| Remove entrants from waitlist | Lottery |
-| Provide data for lottery | Invitation |
-| Update waitlist if accepted/decline/withdrew | SysLog |
-| Enforce maximum number of waitlist slots if limit set | |
-| Persist the waitlist data for history | |
-
 ### Lottery
 | Responsibilities | Collaborators |
 |------|------|
-| Select entrants from WaitingList | Event |
-| Randomly Choose winners | WaitingList |
+| Select entrants from event waitlist data | Event |
+| Randomly choose winners | Event |
 | Handle replacement draws if applicable | Invitation |
 | Record lottery results | EventHistory |
 | Trigger notifications to winners/losses | Notification |
@@ -215,7 +204,7 @@
 | Store Invitation ID | Event |
 | Link invitation to specific event | Entrant |
 | Link invitation to selected entrant | Organizer |
-| Track invitation status | Notification | WaitingList |
+| Track invitation status | Notification |
 | Send invitation notification to entrant | EventHistory |
 | Update entrant's registration response | SysLog |
 | Log invitation response for history | |
@@ -226,8 +215,8 @@
 | Store Notification ID | Event |
 | Store message content | Organizer |
 | Store notification type (LotteryWin/Loss/etc.) | Admin |
-| Store timestamp | Invitation | SysLog |
-| Track accept/decline actions | |
+| Store timestamp | Invitation |
+| Track accept/decline actions | SysLog |
 | Deliver notification to entrant | |
 | Place notification in history for entrant | |
 
@@ -253,7 +242,7 @@
 | Responsibilities | Collaborators |
 |------|------|
 | Store entrant join location | Entrant |
-| Record timestamp | WaitingList |
+| Record timestamp | Event |
 | Associate location with specific event | Event |
 | Provide location data for event maps | EventController |
 | Retrieve location for analytics/reporting | Admin |
@@ -289,14 +278,6 @@
 | Receive input to create an event | OrganizerCreateEventActivity |
 | Receive input to send notification | OrganizerNotificationActivity |
 
-### OrganizerDashboardActivity
-| Responsibilities | Collaborators |
-|------|------|
-| Display number of active events | Organizer |
-| Receive input to view active events | OrganizerViewEventsActivity |
-| Receive input to create an event | OrganizerCreateEventActivity |
-| Receive input to send notification | OrganizerNotificationActivity |
-
 ### OrganizerCreateEventActivity
 | Responsibilities | Collaborators |
 |------|------|
@@ -316,9 +297,8 @@
 | Responsibilities | Collaborators |
 |------|------|
 | Allow input to enable/disable geolocation requirement | Event |
-| Display the waiting list of users | WaitingList |
+| Display the waiting list of users | Event |
 | Allow input to set number of entrants | QRCode |
 | Receive input to navigate to QR code screen | Lottery |
 | Receive input to run lottery | |
 | Receive input to export final enrolled list | |
-
