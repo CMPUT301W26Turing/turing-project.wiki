@@ -1,2 +1,2 @@
-The entrant can create a profile, browse events, join an event waitlist, and withdraw from the event if needed.
+The entrant can create a profile, browse events, join an event waitlist, and withdraw from the event.
 <img width="1200" alt="Join and Withdraw Event" src="https://github.com/user-attachments/assets/cd42c436-0fca-4210-a877-0ab219e72333" />
