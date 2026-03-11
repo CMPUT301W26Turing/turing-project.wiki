@@ -14,3 +14,5 @@
 
 ### alternative
 - Add a navbar that allows switching between the organizer view and the entrant view
+
+- Need to change the browse event page for users flagged as admins to not be able to so easily delete an event; conditionally enable if a button is pressed
