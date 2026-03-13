@@ -32,4 +32,4 @@
     - [Organizer Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Org)
     - [Administrator Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Adm)
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
-  * [UML](https://github.com/CMPUT301W26Turing/turing-project/wiki/Part-3:-UML)
+  * [UML](https://github.com/CMPUT301W26Turing/turing-project/wiki/UML)
