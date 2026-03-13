@@ -26,5 +26,10 @@
     - [Administrator Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Adm)
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
 - Part 3:
+  - [Product Backlog](https://github.com/orgs/CMPUT301W26Turing/projects/3)
+  - Storyboard
+    - [Entrant Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Entrant)
+    - [Organizer Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Org)
+    - [Administrator Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Adm)
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
   * [UML](https://github.com/CMPUT301W26Turing/turing-project/wiki/Part-3:-UML)
