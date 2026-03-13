@@ -1,4 +1,4 @@
-# Project Part 3: UML
+# Project UML
 
 UML created using PlantUML. You will need to download and zoom into the image to properly view it.
 
