@@ -27,4 +27,4 @@
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
 - Part 3:
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
-  * [UML](Part-3:-UML)
+  * [UML](https://github.com/CMPUT301W26Turing/turing-project/wiki/Part-3:-UML)
