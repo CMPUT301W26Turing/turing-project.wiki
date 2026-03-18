@@ -13,7 +13,8 @@
 [Meeting Minutes 1](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-1)  
 [Meeting Minutes 2](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-2)  
 [Meeting Minutes 3](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-3)  
-[Meeting Minutes 4](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-4)  
+[Meeting Minutes 4](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-4)
+[Meeting Minutes 5](https://github.com/CMPUT301W26Turing/turing-project/wiki/Meeting-Minutes-5) 
 
 ## Project Checkpoints
 - Part 1:
