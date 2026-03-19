@@ -22,3 +22,17 @@ For demo:
 - Copy the event details view and name it admin event details view and delete the join waitlist button
 - Organizers CANNOT join their own event
 
+
+- For image uploading, make the process generalized e.g. some class ImageUpload
+- Can enforce dimensions for rendering by showing the circle cropping thing
+- Remember to give the app permissions in manifest file
+- Android makes the file explorer activity for us
+- Add cropping to image selection
+
+What will you work on:
+- Zhaoyang - work on removing images in admin page (rest of the admin functionality). For week 3: worked on deleting profile, deleting events (most of the admin functionality)
+- Miro - work on image uploading for the organizer. For week 3: id most of organizer functionality, updated the UI, some work on the notifications, and the navbar
+- Yuze - work on cascade delete. For week 3: created the notifications, made unit tests for basic classes.
+- Sam - Will assist whoever needs assistance. For week 3: pdated the notifications, joining event not only from notification but also from the event view screen, did admin UI tests
+- Hanzel - Will update our UML. For week 3: made the UML. 
+
