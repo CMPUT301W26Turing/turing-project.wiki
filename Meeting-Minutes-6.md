@@ -7,6 +7,7 @@ For demo:
 - Everybody says something - can't just have one or a couple of people speaking the whole time - everybody should say one or two sentences, have an order assigned, a few points for each person
 - Know how the thing you're talking about is implemented (important!!)
 
+Other:
 - Add date validation for registration start, registration end, event date
 
 - Change the open tag on events in the event browsing screen (update when enrolled)
@@ -17,12 +18,13 @@ For demo:
 - Add an associatedEvents list to the user class to make deleting users and finding associated events easier
 - Potentially separate out waiting list entry types e.g. separate invited list, waiting list, etc.
 
-- Grey out the join waitlist button
+EventDetailsView:
+- Grey out the join waitlist button for organizer
 - Separate out the administrators event viewing from an organizer. If we're browsing events from the admin page, we shouldn't be able to join the waitlist.
 - Copy the event details view and name it admin event details view and delete the join waitlist button
 - Organizers CANNOT join their own event
 
-
+Image uploading:
 - For image uploading, make the process generalized e.g. some class ImageUpload
 - Can enforce dimensions for rendering by showing the circle cropping thing
 - Remember to give the app permissions in manifest file
