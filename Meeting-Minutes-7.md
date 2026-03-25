@@ -1,4 +1,4 @@
-Attendees: Yuze, Miro, Matthew, Zhaoyang
+Attendees: All
 
 ## Notes
 - Add a UI test for accepting an invitation (just open the screen and test if we can click the button)
