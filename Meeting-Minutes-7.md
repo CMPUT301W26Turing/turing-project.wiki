@@ -6,6 +6,7 @@ Attendees: All
   
 - Look at lab 5 to see how to get live updates (snapshot listener)
 - Browse events screen, view event/manage event screen, should all update live, we can show this off in the demo by having an entrant on the browse events screen and someone create an event, with it updating live when the event is created
+- everyone says one or two sentences, look at the audience (demo)
   
 ## Comments
 - Be able to sort, like, dislike
