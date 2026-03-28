@@ -27,13 +27,13 @@ Attendees: All
 - don't leave early
  
 ## Sprint planning  
-Zhaoyang: Admin related image removal
-Yuze: Map thing (hard!!)
-Miro: Wow factor comments
-Sam: Map thing with Yuze and some other issues
-Yuhan: Updated UML
-Zikai: Export user list
-Matthew: Refactoring View and ViewModel classes, finish entrant related user stories
+Zhaoyang: Admin related image removal  
+Yuze: Map thing (hard!!)  
+Miro: Wow factor comments  
+Sam: Map thing with Yuze and some other issues  
+Yuhan: Updated UML  
+Zikai: Export user list  
+Matthew: Refactoring View and ViewModel classes, finish entrant related user stories  
 
 
 
