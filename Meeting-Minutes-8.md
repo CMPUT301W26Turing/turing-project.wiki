@@ -1,3 +1,5 @@
+Attendees: all
+
 ## General fixes
 - Get rid of initial screen in the storyboard
 - Update UML for part 4
