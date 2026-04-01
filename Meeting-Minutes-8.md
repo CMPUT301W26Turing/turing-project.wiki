@@ -25,3 +25,6 @@ Attendees: all
 - Have everything done by Sunday, make sure everything's good
 - Practice the presentation online(?)
 - For comments, make sure there's filtering/sorting by highest likes and most recent
+- Make sure all files have comments and everything is tested
+- For admin deleting organizers, could have two flags to indicate if they've been banned as an organizer or banned as an entrant (banned from creating events or banned from joining events) - these might need to be separate but this needs confirming
+
