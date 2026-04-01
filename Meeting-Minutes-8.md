@@ -20,6 +20,8 @@ Attendees: all
 - Everybody should say something
 - Could even just be quick, short sentences (e.g. "and here's the admin button that takes you to the admin dashboard")
 - One person can operate the emulators while another person talks about the features (this person should still talk at some point)
+- Use the microphone, don't mumble, look at the audience, TIMER
+- Set up beforehand, have the emulator/AS open, don't let one person talk all the time
 
 ## Other
 - Have everything done by Sunday, make sure everything's good
@@ -27,4 +29,12 @@ Attendees: all
 - For comments, make sure there's filtering/sorting by highest likes and most recent
 - Make sure all files have comments and everything is tested
 - For admin deleting organizers, could have two flags to indicate if they've been banned as an organizer or banned as an entrant (banned from creating events or banned from joining events) - these might need to be separate but this needs confirming
+- Check database persistence (realtime updates?)
+- For accept invite, just test the UI for it
+- Can use Mockito for a couple tests but doesn't need to be for everything, just a little
 
+## Admin / Notifications
+- Since notifications persist in the database, if their profile is deleted, their notifications will still exist in the system logs. Ideally, we want to track if a user has been removed. Keep a list of banned device IDs?
+- Note - notifications shouldn't be deleted, we want to keep them even if the user has been deleted - keep keep keep
+- Keep a list in the database of banned device IDs, when a user goes to sign up, check if their device ID doesn't exist in the banned device IDs list
+- Person shouldn't be able to come back and create a new account
