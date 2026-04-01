@@ -22,6 +22,9 @@ Attendees: all
 - One person can operate the emulators while another person talks about the features (this person should still talk at some point)
 - Use the microphone, don't mumble, look at the audience, TIMER
 - Set up beforehand, have the emulator/AS open, don't let one person talk all the time
+- Just talk about the biggest features, maybe try to show some cool stuff like the comments, profile photo, show off map
+- One nice 5-line change we can make to make presentation more smooth - if you implement a snapshot listener on the homepage, when the organizer creates the event, the entrant will get the real-time update
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/1eddc14d-d43f-4779-8b01-ccee16505a9a" />
 
 ## Other
 - Have everything done by Sunday, make sure everything's good
