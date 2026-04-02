@@ -41,3 +41,11 @@ Attendees: all
 - Note - notifications shouldn't be deleted, we want to keep them even if the user has been deleted - keep keep keep
 - Keep a list in the database of banned device IDs, when a user goes to sign up, check if their device ID doesn't exist in the banned device IDs list
 - Person shouldn't be able to come back and create a new account
+
+## Sprint planning
+Miro: Add likes and dislikes to comments  
+Matthew: Finish opt out of all notifications, finish my history page, writing tests, refactoring MVVM stuff  
+Yuze: Finish some of the user stories  
+Sam: Update the story board  
+Zhaoyang: finish the admin stories
+rest fixing UML
