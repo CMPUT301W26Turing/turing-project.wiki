@@ -1,5 +1,5 @@
 # The entrant can create a profile, browse events, join an event waitlist, and withdraw from the event.
-<img width="1200" alt="Join and Withdraw Event" src="https://github.com/user-attachments/assets/cd42c436-0fca-4210-a877-0ab219e72333" />
+<img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/3df8d6be-5a49-40cb-a9b5-fb16a64dd7d5" />
 
 # The entrant can access the “My Profile” page to edit personal information 
 <img width="1200" alt="Blank diagram " src="https://github.com/user-attachments/assets/fb655d3b-8346-429d-b399-0b20930ddc59" />
