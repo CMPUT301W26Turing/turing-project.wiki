@@ -11,7 +11,7 @@
 <img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/658fbbf5-8a76-4177-9292-0136d30b70cd" />
 
 # The entrant can scan a QR code to quickly access the event details page, review the event information, and join the waitlist.
-<img width="1200" alt="Scan" src="https://github.com/user-attachments/assets/7b79c0f7-092a-4ea7-8a6d-77696573b61e" />
+<img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/4199b8ed-3012-4258-bc67-d22ffae2a8a9" />
 
 # The entrant can view event result and waitlist status notifications, and accept or decline an invitation to confirm participation when selected.
 <img width="1200" alt="Notification" src="https://github.com/user-attachments/assets/81311c3b-f50b-4846-bc8e-e1c526bf4dbf" />
