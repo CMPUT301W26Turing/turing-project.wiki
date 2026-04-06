@@ -9,7 +9,7 @@
 
 
 # The organizer can view published events and edit or manage their content and settings.
-<img width="7188" height="700" alt="Blank diagram - Page 6" src="https://github.com/user-attachments/assets/3f653bd2-fc17-47b1-a1e9-63519a1cf877" />
+<img width="5188" height="700" alt="Blank diagram - Page 6" src="https://github.com/user-attachments/assets/3f653bd2-fc17-47b1-a1e9-63519a1cf877" />
 
 
 # The organizer can manage event participants, review registrations, and handle lottery or waitlist-related actions.
