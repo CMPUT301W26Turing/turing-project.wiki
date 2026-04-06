@@ -43,4 +43,4 @@
     - [Organizer Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Org)
     - [Administrator Storyboard](https://github.com/CMPUT301W26Turing/turing-project/wiki/Storyboard-for-Adm)
   - [CRC Cards](https://github.com/CMPUT301W26Turing/turing-project/wiki/CRC-Cards)
-  * [UML](https://github.com/user-attachments/assets/6a466feb-84c3-4462-8b6e-f76acc73f457)
+  * [Final UML](https://github.com/user-attachments/assets/6a466feb-84c3-4462-8b6e-f76acc73f457)
