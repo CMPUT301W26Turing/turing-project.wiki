@@ -13,7 +13,7 @@
 
 
 # The organizer can manage event participants, review registrations, and handle lottery or waitlist-related actions.
-<img width="5088" height="700" alt="Blank diagram - Page 7" src="https://github.com/user-attachments/assets/9f7eeecc-3a4a-4ba2-9588-8fba998517d7" />
+<img width="5088" height="600" alt="Blank diagram - Page 7" src="https://github.com/user-attachments/assets/9f7eeecc-3a4a-4ba2-9588-8fba998517d7" />
 
 
 # The organizer can publish results, send notifications, and follow up on event status and user responses.
