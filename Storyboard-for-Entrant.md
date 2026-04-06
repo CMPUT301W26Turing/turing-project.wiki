@@ -14,5 +14,6 @@
 <img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/e090e3fc-9908-45d8-82f3-366ec85c06dd" />
 
 # The entrant can view event result and waitlist status notifications, and accept or decline an invitation to confirm participation when selected.
-<img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/d4d5ba29-afcc-4717-afdb-ce461567a6f0" />
+<img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/f7ae35c0-72b1-44c2-8ff2-327f773dc335" />
+
 
