@@ -8,7 +8,6 @@
 <img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/e16438ab-f33d-496e-aed4-40bc1e45743a" />
 
 # The entrant can view their event participation history and check the lottery result or the current status of each event.
-<img width="1200" alt="Event History " src="https://github.com/user-attachments/assets/6b622b0c-6e65-4952-905e-723d5e959feb" />
 <img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/658fbbf5-8a76-4177-9292-0136d30b70cd" />
 
 # The entrant can scan a QR code to quickly access the event details page, review the event information, and join the waitlist.
