@@ -5,7 +5,6 @@
 <img width="1200" alt="Personal informmation" src="https://github.com/user-attachments/assets/78153b79-bba4-4ab8-a967-0058a652b0ea" />
 
 # The entrant can delete their profile from the main screen or the “My Profile” page, then choose in a confirmation dialog to permanently delete it or keep the account.
-<img width="1200" alt="Delete Profile" src="https://github.com/user-attachments/assets/a210253d-ef22-44ac-afc4-15a0f7ad5053" />
 <img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/e16438ab-f33d-496e-aed4-40bc1e45743a" />
 
 
