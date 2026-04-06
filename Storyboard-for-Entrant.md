@@ -2,7 +2,7 @@
 <img width="1200" alt="Join and Withdraw Event" src="https://github.com/user-attachments/assets/cd42c436-0fca-4210-a877-0ab219e72333" />
 
 # The entrant can access the “My Profile” page to edit personal information 
-<img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/6526d349-2722-4c5e-b30c-1cf5578d69d3" />
+<img width="1200" alt="Blank diagram " src="https://github.com/user-attachments/assets/fb655d3b-8346-429d-b399-0b20930ddc59" />
 
 # The entrant can delete their profile from the main screen or the “My Profile” page, then choose in a confirmation dialog to permanently delete it or keep the account.
 <img width="1200" alt="Blank diagram" src="https://github.com/user-attachments/assets/e16438ab-f33d-496e-aed4-40bc1e45743a" />
